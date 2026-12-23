@@ -1,0 +1,27 @@
+{
+  "mcmc": {
+    "max_rhat": 1.1,
+    "required_rhat_lt_1_01": false,
+    "min_bulk_ess": 25.0,
+    "working_bulk_ess_threshold_400_met": false,
+    "max_divergences_in_any_fit": 2,
+    "zero_divergences": false,
+    "chains": 2,
+    "cores": 1,
+    "sampler": "PyMC NUTS; ArviZ diagnostics"
+  },
+  "posterior_predictive_checks": "truncated skew-normal catalogue-conditional checks for median, standard deviation, and skewness",
+  "synthetic_injection_recovery": {
+    "replicates": 100,
+    "shape_known_fixed": true,
+    "counts_match_selected_catalogue": true,
+    "selection_conditioned_on_published_magnitude_intervals": true,
+    "full_hierarchical_recovery": false,
+    "note": "calibration experiment fixes LF shape and tests the truncated likelihood and bounded distance priors; it does not validate missing AST or host-selection functions"
+  },
+  "leave_one_out": {
+    "field_level": "not possible: GO-1685 release has no field identifier",
+    "galaxy_level": "descriptive sample-contrast check only; no separate refit"
+  },
+  "validation_pass": false
+}

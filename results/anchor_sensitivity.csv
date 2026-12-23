@@ -1,0 +1,9 @@
+case,anchor_distance_mpc,anchor_mu_mag,galaxy,mu_median,mu_q16,mu_q84,shift_vs_canonical_median,max_rhat,min_bulk_ess,divergences,anchor_handling
+low_component_distance_case,6.7,29.13037401350413,NGC1448,31.295081060626188,31.128443728013053,31.58010252068005,-0.2685295004842132,1.0,180.0,0,fixed endpoint case; not combined into a Gaussian anchor error
+low_component_distance_case,6.7,29.13037401350413,NGC1559,31.279979831275426,31.136227802139892,31.45953770608218,-0.2606968818553099,1.0,180.0,0,fixed endpoint case; not combined into a Gaussian anchor error
+low_component_distance_case,6.7,29.13037401350413,NGC5584,31.761837547599292,31.609809906107,31.9448050949055,-0.2646976424048333,1.0,180.0,0,fixed endpoint case; not combined into a Gaussian anchor error
+low_component_distance_case,6.7,29.13037401350413,NGC5643,30.379283615627596,30.236293121699553,30.572738478771004,-0.2714932364440763,1.0,180.0,0,fixed endpoint case; not combined into a Gaussian anchor error
+high_component_distance_case,8.1,29.54242509439325,NGC1448,31.70773044466804,31.57250421568751,31.92306235401207,0.14411988355763938,1.0,180.0,0,fixed endpoint case; not combined into a Gaussian anchor error
+high_component_distance_case,8.1,29.54242509439325,NGC1559,31.678990031210628,31.568387585229736,31.785260731049743,0.13831331807989145,1.0,180.0,0,fixed endpoint case; not combined into a Gaussian anchor error
+high_component_distance_case,8.1,29.54242509439325,NGC5584,32.1631295816271,32.06013544332522,32.27316582300075,0.13659439162297815,1.0,180.0,0,fixed endpoint case; not combined into a Gaussian anchor error
+high_component_distance_case,8.1,29.54242509439325,NGC5643,30.783994297803435,30.667220669935443,30.897442805890798,0.13321744573176275,1.0,180.0,0,fixed endpoint case; not combined into a Gaussian anchor error

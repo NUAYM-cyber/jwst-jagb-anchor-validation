@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below. Cite the underlying data releases and publications separately."
+title: "JWST JAGB Anchor Calibration, Validation, and H0 Gate"
+version: 0.1.0
+date-released: 2026-12-23
+authors:
+  - family-names: Habib
+    given-names: Nuaym Muhammed
+keywords:
+  - JWST
+  - JAGB
+  - distance ladder
+  - NGC 4258 anchor
+  - validation

@@ -1,0 +1,9 @@
+excluded_host,estimator,remaining_host_count,mean_remaining_host_contrast_mag,interpretation
+NGC1448,mean,3,1.7755657217230276,descriptive leave-one-galaxy-out; not a refitted hierarchical posterior
+NGC1448,median,3,1.8262619650745162,descriptive leave-one-galaxy-out; not a refitted hierarchical posterior
+NGC1559,mean,3,1.726788673114476,descriptive leave-one-galaxy-out; not a refitted hierarchical posterior
+NGC1559,median,3,1.7849843992526846,descriptive leave-one-galaxy-out; not a refitted hierarchical posterior
+NGC5584,mean,3,1.581012303036483,descriptive leave-one-galaxy-out; not a refitted hierarchical posterior
+NGC5584,median,3,1.633726177887547,descriptive leave-one-galaxy-out; not a refitted hierarchical posterior
+NGC5643,mean,3,2.020210807721399,descriptive leave-one-galaxy-out; not a refitted hierarchical posterior
+NGC5643,median,3,2.078741722020022,descriptive leave-one-galaxy-out; not a refitted hierarchical posterior

@@ -1,0 +1,9 @@
+{
+  "decision": "NO_GO_TRACK_A",
+  "h0_inference_performed": false,
+  "track_b_completeness_gate": false,
+  "full_sn_ia_covariance_and_standardization_reproduced": false,
+  "host_and_supernova_selection_corrections_verified": false,
+  "reason": "Track A is active because empirical AST recovery products and the host-target selection probability are unavailable. The task has no validated matched SN Ia likelihood with full covariance and survey-selection corrections. A JAGB distance shift alone is not converted to H0.",
+  "h0_posterior_exported": false
+}

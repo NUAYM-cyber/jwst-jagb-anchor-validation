@@ -1,0 +1,13 @@
+\begin{tabular}{llll}
+\toprule
+component & magnitude\_or\_status & treatment & quantified\_in\_model \\
+\midrule
+NGC 4258 canonical maser anchor & 0.032 mag standard deviation & Gaussian prior on mu\_NGC4258; Reid et al. 2019 as adopted by Casertano et al. 2026 & True \\
+2026 individual-maser-component reanalysis & 6.7 and 8.1 Mpc endpoint cases; each kept separate & Discrete fixed-anchor sensitivity fits; no blended Gaussian & True \\
+LF shape and host-level location scatter & posterior tau\_LF\_host in trace\_A\_flat\_mu.nc & shared M\_J location, per-galaxy skew-normal shape, hierarchical host LF offset & True \\
+GO-1685 individual photometric errors and AST completeness & not released & not estimated; Track A conditional analysis & False \\
+GO-1685 field identifiers and anchor subfield offsets & not released & not identifiable; catalogue has galaxy label only & False \\
+CCHP-to-SH0ES filter/zeropoint transformation & not modeled & catalogues remain separate & False \\
+Targeted-host selection function & not identified & fixed target list; no selection correction & False \\
+\bottomrule
+\end{tabular}
